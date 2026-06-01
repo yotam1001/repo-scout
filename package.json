@@ -1,0 +1,32 @@
+{
+  "name": "repo-scout",
+  "version": "0.1.0",
+  "description": "A tiny CLI that checks whether a repository is ready for open source.",
+  "type": "module",
+  "bin": {
+    "repo-scout": "./bin/repo-scout.js"
+  },
+  "scripts": {
+    "start": "node ./bin/repo-scout.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "cli",
+    "open-source",
+    "repository",
+    "github",
+    "readme",
+    "health-check"
+  ],
+  "author": "yotam1001",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ]
+}
