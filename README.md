@@ -1,5 +1,7 @@
 # Repo Scout
 
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/yotam1001)
+
 Repo Scout is a tiny command-line checker for open-source repository basics. It scans a project folder, gives it a 0-100 readiness score, and points out missing pieces such as a README, license, tests, CI, and contribution guide.
 
 It is intentionally small, dependency-free, and easy to run in local projects or CI.
